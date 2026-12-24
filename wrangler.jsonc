@@ -1,0 +1,10 @@
+{
+  "name": "ledger-line",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": { "bindings": [{ "name": "ACCOUNT", "class_name": "Account" }, { "name": "METER", "class_name": "Meter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Account", "Meter"] }],
+  "vars": { "MAX_CALLS_PER_DAY": "300", "MAX_TURNS_PER_CALL": "60" }
+  // Secrets, set with `wrangler secret put`: ANTHROPIC_API_KEY, TWILIO_AUTH_TOKEN, LINK_SECRET
+}
